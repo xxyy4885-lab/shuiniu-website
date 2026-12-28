@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="水牛数据管理系统官方网站，介绍软件功能、数据处理方式、隐私政策和服务条款。">
+<meta name="description" content="水牛数据管理系统官方网站，介绍软件功能、本地数据存储方式、隐私政策和服务条款。">
 <title>水牛数据管理系统 - 官方网站</title>
 <style>
 *{box-sizing:border-box}
@@ -12,12 +12,15 @@ header{background:#fff;padding:20px max(22px,calc((100% - 1080px)/2));border-bot
 main{max-width:1080px;margin:58px auto;padding:0 22px}
 .hero{background:#fff;padding:54px 42px;border-radius:16px;border:1px solid #e5e9f0}
 h1{font-size:36px;margin-top:0}
+h2{font-size:23px}
 p{color:#657187;line-height:2}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:24px}
 .card{background:#fff;border:1px solid #e5e9f0;border-radius:12px;padding:24px}
 a{color:#2457c5}
 .links{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px}
-footer{text-align:center;padding:30px;color:#657187}
+.policy{background:#fff;border:1px solid #e5e9f0;border-radius:12px;padding:28px;margin-top:22px}
+.policy p{margin:10px 0}
+footer{text-align:center;padding:30px;color:#657187;line-height:1.9}
 @media(max-width:600px){main{margin:28px auto}.hero{padding:32px 24px}h1{font-size:29px}}
 </style>
 </head>
@@ -26,26 +29,32 @@ footer{text-align:center;padding:30px;color:#657187}
 <main>
 <section class="hero">
 <h1>水牛数据管理系统</h1>
-<p>欢迎访问水牛数据管理系统官方网站。本软件是一款 Windows 桌面应用程序，面向 YouTube 频道运营的数据整理和管理场景。</p>
-<p>网站将公开介绍软件功能、数据处理方式、隐私政策及服务条款。</p>
+<p>欢迎访问水牛数据管理系统官方网站。本软件是一款 Windows 桌面应用程序，面向 YouTube 频道运营中的公开视频与评论数据整理和管理场景。</p>
+<p><strong>本地存储说明：</strong>软件在 Windows 电脑上处理和保存的配置、整理结果及其他软件数据，按照软件当前设计仅保存在用户自己的电脑本地，不上传至水牛软件运营者自建的服务器。使用 YouTube / Google 在线服务时，必要的 API 请求仍会发送至相应服务提供方，并受其政策约束。</p>
 <div class="links">
-<a href="privacy.html">隐私政策</a>
-<a href="terms.html">服务条款</a>
+<a href="privacy.html">阅读水牛软件隐私政策</a>
+<a href="terms.html">阅读水牛软件服务条款</a>
 </div>
 </section>
 <section class="cards">
-<div class="card"><h3>公开视频管理</h3><p>整理和查看公开视频相关信息。</p></div>
-<div class="card"><h3>评论数据管理</h3><p>辅助整理和管理视频评论数据。</p></div>
-<div class="card"><h3>隐私与安全</h3><p>了解软件的数据处理方式和隐私保护政策。</p></div>
+<div class="card"><h3>公开视频管理</h3><p>整理和查看用户有权访问的公开视频信息。</p></div>
+<div class="card"><h3>评论数据管理</h3><p>辅助查看、筛选、整理和导出视频评论数据。</p></div>
+<div class="card"><h3>本地数据与隐私</h3><p>了解本地数据存储方式、授权管理和隐私保护措施。</p></div>
 </section>
-<section class="card" style="margin-top:20px">
-<h3>YouTube API Services</h3>
-<p>本软件使用 YouTube API Services。相关功能遵循适用的 YouTube API 开发者政策。</p>
-<p><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 服务条款</a></p>
-<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 隐私权政策</a></p>
-<p>运营主体：个人运营 | 联系邮箱：<a href="mailto:xxyy4885@gmail.com">xxyy4885@gmail.com</a></p>
+<section class="policy">
+<h2>YouTube API 服务说明</h2>
+<p>本软件使用 YouTube API Services 的相关功能。使用相关功能时，用户应遵守适用的 YouTube 服务条款及 YouTube API 服务开发者政策。</p>
+<p><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 官方服务条款</a></p>
+<p><a href="https://developers.google.com/youtube/terms/developer-policies" target="_blank" rel="noopener noreferrer">YouTube API 服务开发者政策</a></p>
+<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 官方隐私权政策</a></p>
+</section>
+<section class="policy">
+<h2>运营者与联系信息</h2>
+<p>软件名称：水牛数据管理系统</p>
+<p>运营主体：个人运营</p>
+<p>联系邮箱：<a href="mailto:xxyy4885@gmail.com">xxyy4885@gmail.com</a></p>
 </section>
 </main>
-<footer>© 2026 水牛数据管理系统<br>本软件与 YouTube / Google 没有官方隶属关系。</footer>
+<footer>© 2026 水牛数据管理系统<br>本软件由个人独立运营，与 YouTube / Google 不存在官方隶属或背书关系。</footer>
 </body>
 </html>
