@@ -1,111 +1,51 @@
-
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>水牛数据管理系统</title>
+<meta name="description" content="水牛数据管理系统官方网站，介绍软件功能、数据处理方式、隐私政策和服务条款。">
+<title>水牛数据管理系统 - 官方网站</title>
 <style>
-body {
-  margin: 0;
-  font-family: Arial, "Microsoft YaHei", sans-serif;
-  color: #263247;
-  background: #f5f7fb;
-}
-header {
-  background: #fff;
-  padding: 22px 8%;
-  border-bottom: 1px solid #e5e9f0;
-  font-size: 21px;
-  font-weight: bold;
-}
-main {
-  max-width: 900px;
-  margin: 65px auto;
-  padding: 0 22px;
-}
-.hero {
-  background: white;
-  padding: 55px 40px;
-  border-radius: 16px;
-  border: 1px solid #e5e9f0;
-}
-h1 { font-size: 38px; }
-p {
-  color: #657187;
-  line-height: 2;
-}
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 18px;
-  margin-top: 25px;
-}
-.card {
-  background: white;
-  border: 1px solid #e5e9f0;
-  border-radius: 12px;
-  padding: 25px;
-}
-a { color: #2457c5; }
-footer {
-  text-align: center;
-  padding: 30px;
-  color: #657187;
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,"Microsoft YaHei",sans-serif;color:#263247;background:#f5f7fb}
+header{background:#fff;padding:20px max(22px,calc((100% - 1080px)/2));border-bottom:1px solid #e5e9f0;font-size:21px;font-weight:bold}
+main{max-width:1080px;margin:58px auto;padding:0 22px}
+.hero{background:#fff;padding:54px 42px;border-radius:16px;border:1px solid #e5e9f0}
+h1{font-size:36px;margin-top:0}
+p{color:#657187;line-height:2}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:24px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:12px;padding:24px}
+a{color:#2457c5}
+.links{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px}
+footer{text-align:center;padding:30px;color:#657187}
+@media(max-width:600px){main{margin:28px auto}.hero{padding:32px 24px}h1{font-size:29px}}
 </style>
 </head>
 <body>
 <header>水牛数据管理系统</header>
-
 <main>
 <section class="hero">
 <h1>水牛数据管理系统</h1>
-<p>
-欢迎访问水牛数据管理系统官方网站。
-本软件是一款 Windows 桌面应用程序，
-面向 YouTube 频道运营的数据整理和管理场景。
-</p>
-<p>
-网站将公开介绍软件功能、数据处理方式、
-隐私政策及服务条款。
-</p>
+<p>欢迎访问水牛数据管理系统官方网站。本软件是一款 Windows 桌面应用程序，面向 YouTube 频道运营的数据整理和管理场景。</p>
+<p>网站将公开介绍软件功能、数据处理方式、隐私政策及服务条款。</p>
+<div class="links">
+<a href="privacy.html">隐私政策</a>
+<a href="terms.html">服务条款</a>
+</div>
 </section>
-
 <section class="cards">
-<div class="card">
-<h3>公开视频管理</h3>
-<p>整理和查看公开视频相关信息。</p>
-</div>
-<div class="card">
-<h3>评论数据管理</h3>
-<p>辅助整理和管理视频评论数据。</p>
-</div>
-<div class="card">
-<h3>隐私与安全</h3>
-<p>了解软件的数据处理方式和隐私保护政策。</p>
-</div>
+<div class="card"><h3>公开视频管理</h3><p>整理和查看公开视频相关信息。</p></div>
+<div class="card"><h3>评论数据管理</h3><p>辅助整理和管理视频评论数据。</p></div>
+<div class="card"><h3>隐私与安全</h3><p>了解软件的数据处理方式和隐私保护政策。</p></div>
 </section>
-
 <section class="card" style="margin-top:20px">
 <h3>YouTube API Services</h3>
-<p>
-本软件使用 YouTube API Services。
-相关功能遵循适用的 YouTube API 开发者政策。
-</p>
-<p>
-<a href="https://www.youtube.com/t/terms">YouTube 服务条款</a>
-</p>
-<p>
-<a href="https://policies.google.com/privacy">Google 隐私权政策</a>
-</p>
+<p>本软件使用 YouTube API Services。相关功能遵循适用的 YouTube API 开发者政策。</p>
+<p><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 服务条款</a></p>
+<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 隐私权政策</a></p>
+<p>运营主体：个人运营 | 联系邮箱：<a href="mailto:xxyy4885@gmail.com">xxyy4885@gmail.com</a></p>
 </section>
 </main>
-
-<footer>
-© 2026 水牛数据管理系统
-<br>
-本软件与 YouTube / Google 没有官方隶属关系。
-</footer>
+<footer>© 2026 水牛数据管理系统<br>本软件与 YouTube / Google 没有官方隶属关系。</footer>
 </body>
 </html>
