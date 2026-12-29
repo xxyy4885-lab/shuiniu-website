@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="水牛数据管理系统隐私政策，说明信息访问、Windows本地存储、使用和删除方式。">
-<title>隐私政策 - 水牛数据管理系统</title>
+<meta name="description" content="ShuiNiu（水牛数据管理系统）隐私政策，说明信息访问、Windows本地存储、使用和删除方式。">
+<title>隐私政策 - ShuiNiu（水牛数据管理系统）</title>
 <style>
 *{box-sizing:border-box}
 body{font-family:Arial,"Microsoft YaHei",sans-serif;max-width:920px;margin:0 auto;padding:28px 22px 60px;line-height:1.9;color:#263247;background:#f5f7fb}
@@ -23,27 +23,29 @@ footer{padding:24px 0;text-align:center;color:#718096}
 </style>
 </head>
 <body>
-<header><a href="index.html">水牛数据管理系统</a></header>
+<header><a href="index.html">ShuiNiu（水牛数据管理系统）</a></header>
 <main>
-<h1>水牛数据管理系统隐私政策</h1>
-<p class="meta">生效日期：2026年12月29日 | 最后更新：2026年12月29日</p>
+<h1>ShuiNiu（水牛数据管理系统）隐私政策</h1>
+<p class="meta">生效日期：2026年12月29日 | 最后更新：2026年12月30日</p>
 
 <h2>一、政策说明</h2>
-<p>水牛数据管理系统（以下简称“本软件”）是一款面向 YouTube 频道运营数据整理与管理场景的 Windows 桌面应用程序。本政策说明本软件可能访问的信息、数据用途、存储方式以及用户如何管理相关数据。</p>
+<p>ShuiNiu（水牛数据管理系统）（以下简称“本软件”）是一款面向 YouTube 频道运营数据整理与管理场景的 Windows 桌面应用程序。本政策说明本软件可能访问的信息、数据用途、存储方式以及用户如何管理相关数据。</p>
 <p class="notice"><strong>数据存储原则：</strong>本软件在用户电脑上处理和保存的配置、整理结果及其他软件数据，仅保存在用户自己的 Windows 电脑本地，不上传至软件运营者自建的服务器。使用 YouTube 或 Google 在线服务时，相关请求仍会按照这些服务各自的规则发送至对应服务提供方。</p>
 
 <h2>二、可能访问的信息</h2>
 <p>根据用户主动使用的功能及授权范围，本软件可能处理以下信息：</p>
 <ul>
 <li>YouTube 公开视频的标题、视频链接、公开统计信息及公开评论。</li>
-<li>YouTube 频道的公开资料。</li>
+<li>YouTube 频道公开名称、频道标识、评论作者名称、公开评论标识、原评论文本及相关视频标识；公开直播互动功能涉及公开聊天室消息及其作者资料。</li>
 <li>用户主动输入或导入的关键词、筛选条件、软件配置及整理内容。</li>
-<li>在用户主动使用 Google OAuth 授权功能时，授权范围内允许访问的相关账户或 YouTube 数据。</li>
+<li>Google OAuth 客户端配置与授权凭据（访问令牌、刷新令牌，如适用），以及用户授权的 YouTube 账户或频道相关数据；实际授权范围以 Google 同意页面为准。</li>
+<li>软件保存的候选回复、用户配置的韩语话术、提交状态、错误及回查日志；公开提交的回复及其账户身份会显示在 YouTube 上。</li>
 </ul>
 <p>实际访问范围以软件界面展示的功能和 Google 授权页面列出的权限为准。</p>
 
 <h2>三、信息用途</h2>
-<p>上述信息用于实现公开视频查询、评论查看与整理、数据筛选、导入导出及用户主动启用的其他软件功能。本软件不会将通过 YouTube API 获取的数据用于与软件功能无关的目的。</p>
+<p>公开视频资料用于检索及展示；评论和公开频道资料用于筛选、整理、匹配回复话术及查看互动上下文。OAuth 授权用于访问授权范围内的数据、代表用户授权的账户提交公开回复或直播聊天室互动（如相应功能可用）。本地日志用于记录提交结果、防止重复及排查错误。软件设计包含韩语评论回复与联系引导场景，回复内容可能指向频道主页的联系渠道。不得将这些功能用于未获同意的个人信息收集、骚扰或垃圾营销。</p>
+<p>软件的 Google 数据使用应限于已披露并经授权的功能，遵守 Google API Services User Data Policy（包括适用的 Limited Use 要求）。不应将授权数据用于未经授权的目的。</p>
 
 <h2>四、数据存储与安全</h2>
 <ul>
@@ -54,11 +56,12 @@ footer{padding:24px 0;text-align:center;color:#718096}
 </ul>
 
 <h2>五、数据共享与披露</h2>
-<p>软件运营者不会出售用户的个人信息，也不会将用户本地保存的软件数据主动提供给第三方。为实现用户主动选择的在线功能，软件可能需要向 YouTube 或 Google 发送相应 API 请求；该等处理受第三方服务条款和隐私政策约束。</p>
+<p>软件运营者不出售用户的个人信息，也不主动接收用户本地保存的软件数据。查询及授权时，关键词、请求参数、账户授权信息等必要数据会发送至 Google 或 YouTube；使用写入功能时，回复正文、目标评论或聊天室标识和所需授权信息会发送至 YouTube，成功发布的内容及发布者公开身份可被其他用户看到。主动打开频道主页外部链接或使用第三方联系工具时，将受到相应服务的隐私政策约束。此网站由 GitHub Pages 托管，网站访问与本地桌面软件数据存储是不同的处理过程。</p>
 
 <h2>六、数据保留与删除</h2>
 <p>保存在用户 Windows 电脑本地的软件数据，由用户自行管理。用户可以通过软件提供的删除功能（如有）或在了解文件用途后手动删除相关本地文件。删除前建议先备份需要保留的数据。</p>
-<p>对于受 YouTube API 开发者政策约束的 API 数据，本软件及其用户应遵守适用的数据更新、删除和保留要求。</p>
+<p>对于受 YouTube API 开发者政策约束的数据，必须根据其类别及时刷新或删除；一般公开 API 数据及其他适用数据不应超过 30 日而未刷新或删除。撤销授权后应停止使用相关授权数据并按适用期限删除。自动清理和刷新功能是否完整覆盖以上要求，尚需核对实际软件版本；在核实前，不应将数据长期保留或启用不符合要求的功能。</p>
+<p>用户可通过联系邮箱提出访问、更正或删除相关个人信息的请求，并获取本地数据删除指引。删除本地记录并不会撤回已在 YouTube 公开发布的回复；可通过相应 YouTube 账户管理公开内容。</p>
 
 <h2>七、Google 授权管理</h2>
 <p>如果用户使用 Google OAuth 授权功能，可以在 Google 账户的第三方应用访问权限页面查看或撤销对应用的授权：</p>
@@ -68,6 +71,7 @@ footer{padding:24px 0;text-align:center;color:#718096}
 <h2>八、第三方服务政策</h2>
 <ul>
 <li><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 服务条款</a></li>
+<li><a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API 服务用户数据政策</a></li>
 <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 隐私权政策</a></li>
 <li><a href="https://developers.google.com/youtube/terms/developer-policies" target="_blank" rel="noopener noreferrer">YouTube API 服务开发者政策</a></li>
 </ul>
@@ -79,11 +83,11 @@ footer{padding:24px 0;text-align:center;color:#718096}
 <p>当软件功能、数据处理方式或适用法律政策发生变化时，运营者可能更新本政策。更新后的版本将在本页面公布，并以页面所示日期作为更新记录。</p>
 
 <h2>十一、运营者与联系方式</h2>
-<p>软件名称：水牛数据管理系统</p>
+<p>软件名称：ShuiNiu（水牛数据管理系统）</p>
 <p>运营主体：个人运营</p>
 <p>联系邮箱：<a href="mailto:xxyy4885@gmail.com">xxyy4885@gmail.com</a></p>
 <p>如对本隐私政策或个人信息处理有疑问，可通过上述邮箱联系。</p>
 </main>
-<footer>© 2026 水牛数据管理系统</footer>
+<footer>© 2026 ShuiNiu（水牛数据管理系统）</footer>
 </body>
 </html>
